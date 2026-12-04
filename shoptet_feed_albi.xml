@@ -31035,9 +31035,9 @@
     <PURCHASE_PRICE>359.29</PURCHASE_PRICE>
     <PRICE>371.07</PRICE>
     <STANDARD_PRICE>449.00</STANDARD_PRICE>
-    <AVAILABILITY_OUT_OF_STOCK>Vyprodáno</AVAILABILITY_OUT_OF_STOCK>
+    <AVAILABILITY_OUT_OF_STOCK>Skladem u dodavatele</AVAILABILITY_OUT_OF_STOCK>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <VISIBILITY>hidden</VISIBILITY>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -56583,9 +56583,9 @@
     <PURCHASE_PRICE>287.28</PURCHASE_PRICE>
     <PRICE>296.69</PRICE>
     <STANDARD_PRICE>359.00</STANDARD_PRICE>
-    <AVAILABILITY_OUT_OF_STOCK>Vyprodáno</AVAILABILITY_OUT_OF_STOCK>
+    <AVAILABILITY_OUT_OF_STOCK>Skladem u dodavatele</AVAILABILITY_OUT_OF_STOCK>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <VISIBILITY>hidden</VISIBILITY>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -97500,7 +97500,7 @@
     <NAME>Stěhováci</NAME>
     <CODE>ALBI-53005</CODE>
     <EXTERNAL_CODE>53005</EXTERNAL_CODE>
-    <DESCRIPTION>&lt;p&gt;V rodinné hře Stěhováci se chopíte náročného úkolu přestěhovat celý dům co nejefektivněji, ale zároveň co nejšetrněji, aby se nic nerozbilo. Hra Stěhováci obsahuje: oboustranný herní plán, 75 dílků s nábytkem, 10 dílků, 4 desky stěhováků, 12 karet pomocníků, 10 karet ceností, žeton prvního hráče, 4 žetony vítězných bodů, 4 žetony poškození, 1 plátěný pytlík, česká a slovenská pravidla.&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;V rodinné hře Stěhováci se chopíte náročného úkolu přestěhovat celý dům co nejefektivněji, ale zároveň co nejšetrněji, aby se nic nerozbilo. Hra Stěhováci obsahuje: oboustranný herní plán, 75 dílků s nábytkem, 10 dílků, 4 desky stěhováků, 12 karet pomocníků, 9 karet starožitností, žeton prvního hráče, 4 žetony vítězných bodů, 4 žetony poškození, 1 plátěný pytlík, česká a slovenská pravidla.&lt;/p&gt;</DESCRIPTION>
     <EAN>8590228109392</EAN>
     <IMAGES>
       <IMAGE>https://b2b.albi.cz/data/images/products/13119/53005.jpg</IMAGE>
@@ -108921,9 +108921,9 @@
     <PURCHASE_PRICE>215.28</PURCHASE_PRICE>
     <PRICE>222.31</PRICE>
     <STANDARD_PRICE>269.00</STANDARD_PRICE>
-    <AVAILABILITY_OUT_OF_STOCK>Skladem u dodavatele</AVAILABILITY_OUT_OF_STOCK>
+    <AVAILABILITY_OUT_OF_STOCK>Vyprodáno</AVAILABILITY_OUT_OF_STOCK>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <VISIBILITY>hidden</VISIBILITY>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -161985,6 +161985,9 @@
     <EAN>8590228122469</EAN>
     <IMAGES>
       <IMAGE>https://b2b.albi.cz/data/images/products/16487/67739.jpg</IMAGE>
+      <IMAGE>https://b2b.albi.cz/data/images/products/16487/67739_1.jpg</IMAGE>
+      <IMAGE>https://b2b.albi.cz/data/images/products/16487/67739_2.jpg</IMAGE>
+      <IMAGE>https://b2b.albi.cz/data/images/products/16487/67739_3.jpg</IMAGE>
     </IMAGES>
     <VAT>21</VAT>
     <PURCHASE_PRICE>143.28</PURCHASE_PRICE>
@@ -162160,6 +162163,397 @@
         <PURCHASE_PRICE> </PURCHASE_PRICE>
         <PRICE>131.40</PRICE>
         <STANDARD_PRICE>131.40</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+    </PRICELISTS>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Pac-Man Fishing game</NAME>
+    <CODE>ALBI-66404</CODE>
+    <EXTERNAL_CODE>66404</EXTERNAL_CODE>
+    <DESCRIPTION>&lt;p&gt;Postřehová společenská hra na motivy PAC-MAN, fungující jako variace na hru Hladové rybičky. Cílem je chytit na háček co nejvíce PAC-MANŮ ve chvíli, kdy otevřou tlamu. Hra nabízí dvě herní varianty: běžné chytání (všichni hrají současně, dokud nejsou pochytáni všichni) a rychlé chytání (lov na čas po dobu 1 minuty). Zařízení je napájeno jednou baterií typu C (1,5 V), která není součástí balení.&lt;/p&gt;
+&lt;h3&gt;Hra obsahuje:&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;4 rybářské pruty&lt;/li&gt;&lt;li&gt;21 Pac-manů&lt;/li&gt;&lt;li&gt;1 otáčecí rybník&lt;/li&gt;&lt;li&gt;1 arch samolepek&lt;/li&gt;&lt;li&gt;návod.&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <EAN>8590228123084</EAN>
+    <IMAGES>
+      <IMAGE>https://b2b.albi.cz/data/images/products/16488/66404.jpg</IMAGE>
+      <IMAGE>https://b2b.albi.cz/data/images/products/16488/66404_1.jpg</IMAGE>
+    </IMAGES>
+    <VAT>21</VAT>
+    <PURCHASE_PRICE>287.28</PURCHASE_PRICE>
+    <PRICE>296.69</PRICE>
+    <STANDARD_PRICE>359.00</STANDARD_PRICE>
+    <AVAILABILITY_OUT_OF_STOCK>Skladem u dodavatele</AVAILABILITY_OUT_OF_STOCK>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Minimální počet hráčů</NAME>
+        <VALUE>1</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální počet hráčů</NAME>
+        <VALUE>4</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Doporučený věk</NAME>
+        <VALUE>3+</VALUE>
+      </INFORMATION_PARAMETER>
+    </INFORMATION_PARAMETERS>
+    <CATEGORIES>
+      <CATEGORY id="1692">neroztřízené</CATEGORY>
+      <CATEGORY id="957">Kompletní nabídka her &gt; Hry podle vydavatele &gt; Albi</CATEGORY>
+      <CATEGORY id="898">Kompletní nabídka her &gt; Hry podle herní kategorie &gt; Dětské hry</CATEGORY>
+      <CATEGORY id="1362">Kompletní nabídka her &gt; Hry podle věku &gt; Pro děti od 3 let</CATEGORY>
+      <CATEGORY id="813">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro jednoho hráče</CATEGORY>
+      <CATEGORY id="816">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro dva hráče</CATEGORY>
+      <CATEGORY id="819">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro tři hráče</CATEGORY>
+      <CATEGORY id="822">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro čtyři hráče</CATEGORY>
+      <DEFAULT_CATEGORY id="975">Kompletní nabídka her</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <LOGISTIC>
+      <WEIGHT>0.517</WEIGHT>
+      <HEIGHT>28.6</HEIGHT>
+      <WIDTH>26.3</WIDTH>
+      <DEPTH>5</DEPTH>
+    </LOGISTIC>
+    <PRICELISTS>
+      <PRICELIST>
+        <TITLE>Ceník - pokladna</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>329.75</PRICE>
+        <STANDARD_PRICE>329.75</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>VO ceník (40%)</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>329.75</PRICE>
+        <STANDARD_PRICE>329.75</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>Velkoobchodní ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>329.75</PRICE>
+        <STANDARD_PRICE>329.75</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>Velkoobchodní ceník SK</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>329.75</PRICE>
+        <STANDARD_PRICE>329.75</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>DMOC</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>329.75</PRICE>
+        <STANDARD_PRICE>329.75</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>TOP ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>263.64</PRICE>
+        <STANDARD_PRICE>263.64</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>Ceník pro deskoherní kluby, knihovny atd.</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>263.64</PRICE>
+        <STANDARD_PRICE>263.64</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>VIP ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>255.37</PRICE>
+        <STANDARD_PRICE>255.37</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+    </PRICELISTS>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Minecraft Arcade Pinball</NAME>
+    <CODE>ALBI-66417</CODE>
+    <EXTERNAL_CODE>66417</EXTERNAL_CODE>
+    <DESCRIPTION>&lt;p&gt;Stolní elektronický pinball na motivy hry Minecraft. Hráč má k dispozici celkem 3 ocelové kuličky, které pomocí odpalovacích páček směřuje na odrážeče a do horní smyčky hrací plochy. Za zásahy cílových lokací získává body, včetně časově omezených bonusů (500 nebo 1 000 bodů). Hra disponuje digitálním počítadlem skóre s pamětí nejvyššího výsledku do maxima 99 999 bodů, světelnými a zvukovými efekty a regulací hlasitosti. Zařízení je napájeno 4 bateriemi typu AA (1,5 V), které nejsou součástí balení. Hra je určena pro děti od 3 let. Hra obsahuje: 1 pinbolový stůl, 2 nožičky stolu, 1 arch samolepek, návod k použití.&lt;/p&gt;</DESCRIPTION>
+    <EAN>8590228123121</EAN>
+    <IMAGES>
+      <IMAGE>https://b2b.albi.cz/data/images/products/16489/66417.jpg</IMAGE>
+      <IMAGE>https://b2b.albi.cz/data/images/products/16489/66417_1.jpg</IMAGE>
+    </IMAGES>
+    <VAT>21</VAT>
+    <PURCHASE_PRICE>719.28</PURCHASE_PRICE>
+    <PRICE>742.98</PRICE>
+    <STANDARD_PRICE>899.00</STANDARD_PRICE>
+    <AVAILABILITY_OUT_OF_STOCK>Skladem u dodavatele</AVAILABILITY_OUT_OF_STOCK>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Minimální počet hráčů</NAME>
+        <VALUE>1</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální počet hráčů</NAME>
+        <VALUE>1</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Doporučený věk</NAME>
+        <VALUE>3+</VALUE>
+      </INFORMATION_PARAMETER>
+    </INFORMATION_PARAMETERS>
+    <CATEGORIES>
+      <CATEGORY id="1692">neroztřízené</CATEGORY>
+      <CATEGORY id="957">Kompletní nabídka her &gt; Hry podle vydavatele &gt; Albi</CATEGORY>
+      <CATEGORY id="898">Kompletní nabídka her &gt; Hry podle herní kategorie &gt; Dětské hry</CATEGORY>
+      <CATEGORY id="1362">Kompletní nabídka her &gt; Hry podle věku &gt; Pro děti od 3 let</CATEGORY>
+      <CATEGORY id="813">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro jednoho hráče</CATEGORY>
+      <DEFAULT_CATEGORY id="975">Kompletní nabídka her</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <LOGISTIC>
+      <WEIGHT>1.238</WEIGHT>
+      <HEIGHT>28</HEIGHT>
+      <WIDTH>41</WIDTH>
+      <DEPTH>10</DEPTH>
+    </LOGISTIC>
+    <PRICELISTS>
+      <PRICELIST>
+        <TITLE>Ceník - pokladna</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>825.62</PRICE>
+        <STANDARD_PRICE>825.62</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>VO ceník (40%)</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>825.62</PRICE>
+        <STANDARD_PRICE>825.62</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>Velkoobchodní ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>825.62</PRICE>
+        <STANDARD_PRICE>825.62</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>Velkoobchodní ceník SK</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>825.62</PRICE>
+        <STANDARD_PRICE>825.62</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>DMOC</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>825.62</PRICE>
+        <STANDARD_PRICE>825.62</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>TOP ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>652.07</PRICE>
+        <STANDARD_PRICE>652.07</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>Ceník pro deskoherní kluby, knihovny atd.</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>652.07</PRICE>
+        <STANDARD_PRICE>652.07</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+      </PRICELIST>
+      <PRICELIST>
+        <TITLE>VIP ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>635.54</PRICE>
+        <STANDARD_PRICE>635.54</STANDARD_PRICE>
         <PRICE_RATIO>1</PRICE_RATIO>
         <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
         <ACTION_PRICE> </ACTION_PRICE>
