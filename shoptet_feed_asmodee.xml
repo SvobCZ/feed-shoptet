@@ -1810,7 +1810,7 @@
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <STANDARD_PRICE>206.00</STANDARD_PRICE>
     <LOGISTIC>
-      <WEIGHT>0</WEIGHT>
+      <WEIGHT>0.11</WEIGHT>
       <HEIGHT>0</HEIGHT>
       <WIDTH>0</WIDTH>
       <DEPTH>0</DEPTH>
@@ -25696,6 +25696,237 @@
       </PRICELISTS>
     </SHOPITEM>
   <SHOPITEM>
+    <EXTERNAL_CODE>ASLIBTL02CSSK</EXTERNAL_CODE>
+    <EAN>3558387009477</EAN>
+    <PURCHASE_PRICE>293.28</PURCHASE_PRICE>
+    <PRICE>311.57</PRICE>
+    <NAME>Krajina zvířat: Crescendo</NAME>
+    <DESCRIPTION>&lt;p&gt;Toto velké rozšíření pro Krajinu zvířat navazuje na prostorové skládání základní hry, v níž vybíráte barevné žetony, tvoříte z nich řeky, pole, stromy, hory či budovy a připravujete vhodné biotopy pro zvířata. Rozšíření tento základ obohacuje třemi moduly, které můžete zapojit samostatně nebo vzájemně kombinovat.&lt;/p&gt;
+&lt;p&gt;Společníci Přidejte do hry trochu nenáročné strategie. Společníci jsou tichými svědky životního cyklu přírody. Přidejte nové karty do balíčku karet zvířat a budujte propojení mezi zvířaty a jejich společníky.&lt;/p&gt;
+&lt;p&gt;Útočiště Přidá hře na obtížnosti a strategii. Vytvářejte dechberoucí krajiny, kde je možné umístit vícero zvířat. Pokud se zaměříte na určitý druh karet, umožní vám to umístit více kostek zvířat.&lt;/p&gt;
+&lt;p&gt;Nové desky hráčů Vytvářejte díky těmto neprobádaným teritoriím nové krajiny. Experimentujte se zavlažovacími systémy a různorodými prostředími a objevte nové způsoby, jak vytvářet krajiny a získat více bodů.&lt;/p&gt;
+&lt;p&gt;Ke hře je potřeba základní hra Krajina zvířat.&lt;/p&gt;
+&lt;h3&gt;Obsah balení:&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;10 karet útočišť&lt;/li&gt;&lt;li&gt;4 desky hráčů&lt;/li&gt;&lt;li&gt;4 pomocné karty hráčů&lt;/li&gt;&lt;li&gt;10 karet společníků&lt;/li&gt;&lt;li&gt;20 kostek společníků&lt;/li&gt;&lt;li&gt;1 bodovací tabulka&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;česká a slovenská pravidla&lt;/p&gt;</DESCRIPTION>
+    <SHORT_DESCRIPTION>První velké rozšíření pro bestseller Krajina zvířat.</SHORT_DESCRIPTION>
+    <META_DESCRIPTION>První velké rozšíření pro bestseller Krajina zvířat.</META_DESCRIPTION>
+    <MANUFACTURER>Libellud</MANUFACTURER>
+    <SUPPLIER>Asmodee Czech Republic</SUPPLIER>
+    <IMAGES>
+      <IMAGE>https://images.asmodee.cz/original/1/ASLIBTL02CSSK.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/2/ASLIBTL02CSSK.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/3/ASLIBTL02CSSK.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/4/ASLIBTL02CSSK.jpg</IMAGE>
+      </IMAGES>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>1</ACTIVE>
+        </FLAG>
+      </FLAGS>
+    <AVAILABILITY_OUT_OF_STOCK>Vyprodáno</AVAILABILITY_OUT_OF_STOCK>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <STANDARD_PRICE>377.00</STANDARD_PRICE>
+    <LOGISTIC>
+      <WEIGHT>0.68</WEIGHT>
+      <HEIGHT>21.4</HEIGHT>
+      <WIDTH>21.4</WIDTH>
+      <DEPTH>3.6</DEPTH>
+      </LOGISTIC>
+    <CATEGORIES>
+      <CATEGORY id="1692">neroztřízené</CATEGORY>
+      <CATEGORY id="960">Kompletní nabídka her &gt; Hry podle vydavatele &gt; Asmodee</CATEGORY>
+      <CATEGORY id="1359">Kompletní nabídka her &gt; Hry podle věku &gt; Pro děti od 10 let</CATEGORY>
+      <CATEGORY id="813">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro jednoho hráče</CATEGORY>
+      <CATEGORY id="816">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro dva hráče</CATEGORY>
+      <CATEGORY id="819">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro tři hráče</CATEGORY>
+      <CATEGORY id="822">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro čtyři hráče</CATEGORY>
+      <DEFAULT_CATEGORY id="975">Kompletní nabídka her</DEFAULT_CATEGORY>
+      </CATEGORIES>
+    <RELATED_VIDEOS>
+      <RELATED_VIDEO>
+        <TEXT>Video</TEXT>
+        <YOUTUBE_VIDEO_CODE>tOMQveBXFwY</YOUTUBE_VIDEO_CODE>
+        </RELATED_VIDEO>
+      </RELATED_VIDEOS>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Rok vydání (v češtině):</NAME>
+        <VALUE>2026</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Minimální počet hráčů</NAME>
+        <VALUE>1</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální počet hráčů</NAME>
+        <VALUE>4</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Doporučený věk</NAME>
+        <VALUE>10+</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Herní doba</NAME>
+        <VALUE>30 minut.</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Jazyk pravidel</NAME>
+        <VALUE>Čeština</VALUE>
+        <VALUE>Slovenština</VALUE>
+        </INFORMATION_PARAMETER>
+      </INFORMATION_PARAMETERS>
+    <VISIBILITY>hidden</VISIBILITY>
+    <PRICELISTS>
+      <PRICELIST>
+        <TITLE>Ceník - pokladna</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>346.28</PRICE>
+        <STANDARD_PRICE>346.28</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>VO ceník (40%)</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>346.28</PRICE>
+        <STANDARD_PRICE>346.28</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>Velkoobchodní ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>346.28</PRICE>
+        <STANDARD_PRICE>346.28</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>Velkoobchodní ceník SK</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>346.28</PRICE>
+        <STANDARD_PRICE>346.28</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>DMOC</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>346.28</PRICE>
+        <STANDARD_PRICE>346.28</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>TOP ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>271.9</PRICE>
+        <STANDARD_PRICE>271.9</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>Ceník pro deskoherní kluby, knihovny atd.</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>271.9</PRICE>
+        <STANDARD_PRICE>271.9</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>VIP ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>263.64</PRICE>
+        <STANDARD_PRICE>263.64</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      </PRICELISTS>
+    </SHOPITEM>
+  <SHOPITEM>
     <EXTERNAL_CODE>ASLIBTLBO01CSSK</EXTERNAL_CODE>
     <EAN>3558387007879</EAN>
     <PURCHASE_PRICE>97.29</PURCHASE_PRICE>
@@ -42916,6 +43147,240 @@
         <PURCHASE_PRICE> </PURCHASE_PRICE>
         <PRICE>420.66</PRICE>
         <STANDARD_PRICE>420.66</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      </PRICELISTS>
+    </SHOPITEM>
+  <SHOPITEM>
+    <EXTERNAL_CODE>ASZMGCDS0101CZ</EXTERNAL_CODE>
+    <EAN>841333143145</EAN>
+    <PURCHASE_PRICE>363.28</PURCHASE_PRICE>
+    <PRICE>385.95</PRICE>
+    <NAME>Citadela Duel</NAME>
+    <DESCRIPTION>&lt;p&gt;V Citadele Duel se se svým soupeřem předháníte v navrhování nejvýnosnějších městských staveb království. Získejte vliv v radě, najímejte mocné spojence, budujte hodnotné stavby a pokuste se v každém tahu přelstít svého soupeře. Jakmile bude město dokončeno, pouze jediná vize zastíní ostatní!&lt;/p&gt;
+&lt;p&gt;Citadela Duel je napínavý střet, ve kterém vyhrávají mazanost a ambice. Dva soupeřící stavitelé se předhánějí v utváření budoucí podoby citadely, snaží se navrhnout plány čtvrtí, které přinesou nejvíce bohatství a zajistí nehynoucí slávu.&lt;/p&gt;
+&lt;p&gt;Budujte mocné stavby napříč různými čtvrtěmi – od rušných obchodních středisek po impozantní vojenské tvrze, najímejte do svých řad vlivné postavy jako vychytralou královnu, nebezpečnou mordýřku a nemilosrdnou žoldnéřku. Každý spojenec, kterého najmete, může představovat výhodu i pro vašeho soupeře. Předvídejte proto jeho tahy a jednejte rozhodně.&lt;/p&gt;
+&lt;p&gt;Jakmile bude vystavěna poslední budova, bohatší stavitel zvítězí.&lt;/p&gt;
+&lt;p&gt;Proč byste si měli hru koupit - Citadela Duel byla navržena přímo pro dva soupeře, takže každé rozhodnutí míří proti konkrétnímu protivníkovi a nikdo nečeká na tah dalších hráčů. - Výběr a předávání postav vás nutí sledovat nejen vlastní možnosti, ale také karty, které jste poslali na druhou stranu stolu, a úmysly jejich nového majitele. - Společné město se během hry postupně mění v přehlednou kroniku vašeho soupeření, kde každá destička ukazuje úspěšný plán nebo promarněnou příležitost. - Veřejná nabídka staveb umožňuje plánovat několik tahů dopředu, zatímco skryté jedinečné budovy přinášejí překvapení a pokaždé mění dostupné kombinace. - Devět rozdílných postav vám dává nástroje pro výstavbu, hospodaření i přímé zásahy, takže svou taktiku můžete průběžně přizpůsobovat vývoji města. - Souboj o radní není pouhým doplňkem, protože většina v radě určuje výhodu během rozvoje a na konci partie přináší další vítězné body. - Královská stráž vytváří bezpečné místo v jinak neklidném městě, její přesun proto může ochránit vaše bohatství nebo otevřít cestu k soupeřově stavbě. - Partie se odehrává na kompaktní ploše a trvá přibližně půl hodiny, přesto během ní vystřídáte výběr rolí, hospodaření, výstavbu i boj o kontrolu. - Bodování odměňuje hodnotné budovy, uložené mince i vliv v radě, a dovoluje vám tak hledat vlastní cestu k převaze místo jediného správného postupu. - Náhodná úvodní sestava a proměnlivé jedinečné stavby zajišťují, že další duel nezačne stejným problémem a nebude vyžadovat totožná rozhodnutí jako předchozí partie.&lt;/p&gt;
+&lt;h3&gt;Obsah balení:&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;30 destiček&lt;/li&gt;&lt;li&gt;1 figurka královské stráže&lt;/li&gt;&lt;li&gt;9 žetonů radních&lt;/li&gt;&lt;li&gt;9 karet postav&lt;/li&gt;&lt;li&gt;2 přehledové karty&lt;/li&gt;&lt;li&gt;25 zlatých mincí&lt;/li&gt;&lt;li&gt;2 sáčky&lt;/li&gt;&lt;li&gt;2 stojánky&lt;/li&gt;&lt;li&gt;1 deska rady&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;česká pravidla&lt;/p&gt;</DESCRIPTION>
+    <SHORT_DESCRIPTION>Dva stavitelé. Jedno město. Nekonečné soupeření.</SHORT_DESCRIPTION>
+    <META_DESCRIPTION>Dva stavitelé. Jedno město. Nekonečné soupeření.</META_DESCRIPTION>
+    <MANUFACTURER>Z-Man</MANUFACTURER>
+    <SUPPLIER>Asmodee Czech Republic</SUPPLIER>
+    <IMAGES>
+      <IMAGE>https://images.asmodee.cz/original/1/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/2/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/3/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/4/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/5/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/6/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/7/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/8/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/9/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/10/ASZMGCDS0101CZ.jpg</IMAGE>
+      <IMAGE>https://images.asmodee.cz/original/11/ASZMGCDS0101CZ.jpg</IMAGE>
+      </IMAGES>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>1</ACTIVE>
+        </FLAG>
+      </FLAGS>
+    <AVAILABILITY_OUT_OF_STOCK>Vyprodáno</AVAILABILITY_OUT_OF_STOCK>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <STANDARD_PRICE>467.00</STANDARD_PRICE>
+    <LOGISTIC>
+      <WEIGHT>0.7</WEIGHT>
+      <HEIGHT>22.8</HEIGHT>
+      <WIDTH>15</WIDTH>
+      <DEPTH>5</DEPTH>
+      </LOGISTIC>
+    <CATEGORIES>
+      <CATEGORY id="1692">neroztřízené</CATEGORY>
+      <CATEGORY id="960">Kompletní nabídka her &gt; Hry podle vydavatele &gt; Asmodee</CATEGORY>
+      <CATEGORY id="1395">Kompletní nabídka her &gt; Hry podle věku &gt; Pro děti od 14 let</CATEGORY>
+      <CATEGORY id="816">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro dva hráče</CATEGORY>
+      <DEFAULT_CATEGORY id="975">Kompletní nabídka her</DEFAULT_CATEGORY>
+      </CATEGORIES>
+    <RELATED_VIDEOS>
+      <RELATED_VIDEO>
+        <TEXT>Video</TEXT>
+        <YOUTUBE_VIDEO_CODE>a0MEs53BnCs</YOUTUBE_VIDEO_CODE>
+        </RELATED_VIDEO>
+      </RELATED_VIDEOS>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Rok vydání (v češtině):</NAME>
+        <VALUE>2026</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Minimální počet hráčů</NAME>
+        <VALUE>2</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální počet hráčů</NAME>
+        <VALUE>2</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Doporučený věk</NAME>
+        <VALUE>14+</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Herní doba</NAME>
+        <VALUE>30 minut</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Jazyk pravidel</NAME>
+        <VALUE>Čeština</VALUE>
+        </INFORMATION_PARAMETER>
+      </INFORMATION_PARAMETERS>
+    <VISIBILITY>hidden</VISIBILITY>
+    <PRICELISTS>
+      <PRICELIST>
+        <TITLE>Ceník - pokladna</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>428.93</PRICE>
+        <STANDARD_PRICE>428.93</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>VO ceník (40%)</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>428.93</PRICE>
+        <STANDARD_PRICE>428.93</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>Velkoobchodní ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>428.93</PRICE>
+        <STANDARD_PRICE>428.93</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>Velkoobchodní ceník SK</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>428.93</PRICE>
+        <STANDARD_PRICE>428.93</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>DMOC</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>428.93</PRICE>
+        <STANDARD_PRICE>428.93</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>TOP ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>329.75</PRICE>
+        <STANDARD_PRICE>329.75</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>Ceník pro deskoherní kluby, knihovny atd.</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>329.75</PRICE>
+        <STANDARD_PRICE>329.75</STANDARD_PRICE>
+        <PRICE_RATIO>1</PRICE_RATIO>
+        <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
+        <ACTION_PRICE> </ACTION_PRICE>
+        <APPLY_LOYALTY_DISCOUNT>0</APPLY_LOYALTY_DISCOUNT>
+        <APPLY_VOLUME_DISCOUNT>0</APPLY_VOLUME_DISCOUNT>
+        <APPLY_QUANTITY_DISCOUNT>0</APPLY_QUANTITY_DISCOUNT>
+        <APPLY_DISCOUNT_COUPON>0</APPLY_DISCOUNT_COUPON>
+        <FREE_SHIPPING>0</FREE_SHIPPING>
+        <FREE_BILLING>0</FREE_BILLING>
+        <MINIMAL_AMOUNT> </MINIMAL_AMOUNT>
+        <MAXIMAL_AMOUNT> </MAXIMAL_AMOUNT>
+        </PRICELIST>
+      <PRICELIST>
+        <TITLE>VIP ceník</TITLE>
+        <VAT>21</VAT>
+        <PURCHASE_PRICE> </PURCHASE_PRICE>
+        <PRICE>321.49</PRICE>
+        <STANDARD_PRICE>321.49</STANDARD_PRICE>
         <PRICE_RATIO>1</PRICE_RATIO>
         <MIN_PRICE_RATIO>0</MIN_PRICE_RATIO>
         <ACTION_PRICE> </ACTION_PRICE>
