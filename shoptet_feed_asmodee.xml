@@ -35214,6 +35214,13 @@
     <PURCHASE_PRICE>769.25</PURCHASE_PRICE>
     <PRICE>817.36</PRICE>
     <NAME>Poslední titán</NAME>
+    <DESCRIPTION>&lt;p&gt;Každý svět napříč multivesmírem je utvářen příběhy, které vypráví. Některé jsou prastarými mýty, jiné velkými legendami a mnoho z nich dnes pochází přímo ze stránek komiksových knih. A jak to vypadá, multivesmír je prachbídný v odmítání skvělých nápadů. S tolika světy, které utváří své vlastní hrdiny, nestvůry a božstva, začíná být poněkud těsno. Příliš šampiónů, příliš eg, příliš vyvolených. Takže multivesmír udělal to co vždycky, když se věci začnou zamotávat. Stvořil arénu a řekl: „Dobrá, vyřešte to.“ Každý svět vyslal svého nejlepšího titána. Bojují o čest, hrdost, právo se chvástat a oficiálně o rovnováhu. Když se usadí prach, zůstane jen jeden. Poslední titán.&lt;/p&gt;
+&lt;p&gt;Pro tento souboj si hráči pomocí draftu sestaví tým legendárních titánů napříč věky, mýty a fantazií. Každý disponuje jedinečnými schopnostmi. Své titány pak budete posílat do arény, kde se budou utkávat v nelítostných kostkových duelech. Volte soupeře s rozvahou, podporujte své titány kartami vylepšení a přechytračte své nepřátele. Kdo vydrží do konce, se stane posledním titánem a vítězem hry!&lt;/p&gt;
+&lt;h3&gt;Obsah balení:&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;100 karet titánů&lt;/li&gt;&lt;li&gt;50 karet vylepšení&lt;/li&gt;&lt;li&gt;88 žetonů&lt;/li&gt;&lt;li&gt;2 speciální kostky&lt;/li&gt;&lt;li&gt;5 přehledových karet&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;česká pravidla&lt;/p&gt;</DESCRIPTION>
+    <SHORT_DESCRIPTION>Kompetitivní bojová hra s draftem.</SHORT_DESCRIPTION>
+    <META_DESCRIPTION>Kompetitivní bojová hra s draftem.</META_DESCRIPTION>
     <MANUFACTURER>Nerdlab Games</MANUFACTURER>
     <SUPPLIER>Asmodee Czech Republic</SUPPLIER>
     <IMAGES>
@@ -35248,12 +35255,34 @@
     <CATEGORIES>
       <CATEGORY id="1692">neroztřízené</CATEGORY>
       <CATEGORY id="960">Kompletní nabídka her &gt; Hry podle vydavatele &gt; Asmodee</CATEGORY>
+      <CATEGORY id="1359">Kompletní nabídka her &gt; Hry podle věku &gt; Pro děti od 10 let</CATEGORY>
+      <CATEGORY id="813">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro jednoho hráče</CATEGORY>
+      <CATEGORY id="816">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro dva hráče</CATEGORY>
+      <CATEGORY id="819">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro tři hráče</CATEGORY>
+      <CATEGORY id="822">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro čtyři hráče</CATEGORY>
+      <CATEGORY id="825">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro pět hráčů</CATEGORY>
       <DEFAULT_CATEGORY id="975">Kompletní nabídka her</DEFAULT_CATEGORY>
       </CATEGORIES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Rok vydání (v češtině):</NAME>
         <VALUE>2027</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Minimální počet hráčů</NAME>
+        <VALUE>1</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální počet hráčů</NAME>
+        <VALUE>5</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Doporučený věk</NAME>
+        <VALUE>10+</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Herní doba</NAME>
+        <VALUE>20-50 minut</VALUE>
         </INFORMATION_PARAMETER>
       </INFORMATION_PARAMETERS>
     <VISIBILITY>hidden</VISIBILITY>
@@ -70694,6 +70723,7 @@
     <NAME>Star Wars: The Deckbuilding Game - Piráti, balíček frakce</NAME>
     <DESCRIPTION>&lt;p&gt;„Ty se máš o pirátech hodně co učit.“ — kapitán Silvo&lt;/p&gt;
 &lt;p&gt;Rozšíření Piráti obsahuje vše, co potřebujete, abyste ke své hře STAR WARS™: THE DECKBUILDING GAME přidali pirátskou frakci: 10 karet základen, 10 startovních karet, 30 galaktických karet a 1 oboustrannou kartu rovnováhy Síly. Toto rozšíření také obsahuje 19 neutrálních karet: 3 karty základen, 15 galaktických karet a 1 Pykeský repulzorový vlak. Tyto karty se používají v novém herním módu hra 3 hráčů.&lt;/p&gt;
+&lt;p&gt;Proč byste si měli rozšíření koupit - Nová frakce s vlastním herním stylem. Zapomeňte na tradiční soupeření světla a temnoty a postavte se do čela pirátské posádky, jejíž úspěch závisí na schopnosti využívat příležitostí, získávat kořist a proměňovat nepřátelské ztráty ve vlastní výhody. - Rabování jako nový taktický nástroj. Úspěšné útoky na nepřátelské základny vám mohou přinést více než pouhé poškození, neboť díky schopnostem pirátských jednotek získáte další zdroje či karty a zároveň ovlivníte obsah soupeřova dobíracího balíčku. - Vlastní pirátské základny a nové kombinace karet. Deset základen včetně lokací Nevarro, Takodana či At Attin vám umožní přizpůsobovat strategii průběhu partie a hledat zajímavé kombinace schopností s jednotkami a válečnými loděmi. - Galaktický konflikt ve třech hráčích. Rozdělte svou pozornost mezi dva protivníky, využívejte jejich vzájemného soupeření a uzavírejte dočasné dohody, které vám mohou pomoci zvrátit nepříznivý vývoj partie. - Rozšířené možnosti taktiky a vyjednávání. Dvě dostupné galaktické nabídky, nové neutrální karty a možnost rozdělit své útočné síly mezi oba protivníky přinášejí rozhodnutí, s nimiž se ve standardním souboji dvou hráčů nesetkáte. - Kompatibilita s oběma základními hrami. Postavte piráty proti Impériu, povstalcům, Republice nebo separatistům, případně je zkombinujte s dalšími dostupnými frakcemi a objevujte střetnutí, která překračují hranice jednotlivých období světa Star Wars. - Vyšší znovuhratelnost celé série. Každá další frakce rozšiřuje počet možných střetnutí, takže můžete své oblíbené strategie prověřovat proti novým protivníkům a hledat způsoby, jak se vypořádat s jejich specifickými schopnostmi. - Známé postavy a atmosféra galaktického podsvětí. Kapitán Silvo, Brutus a další postavy ze světa Star Wars vám umožní poznat galaxii z perspektivy těch, pro které jsou bohatství, svoboda a vlastní prospěch důležitější než věrnost kterékoli z válčících stran.&lt;/p&gt;
 &lt;p&gt;K HRANÍ POTŘEBUJETE JEDNU Z EDIC ZÁKLADNÍ HRY STAR WARS™: THE DECKBUILDING GAME.&lt;/p&gt;
 &lt;h3&gt;Obsah balení:&lt;/h3&gt;
 &lt;ul&gt;&lt;li&gt;70 karet&lt;/li&gt;&lt;/ul&gt;
@@ -70730,12 +70760,35 @@
     <CATEGORIES>
       <CATEGORY id="1692">neroztřízené</CATEGORY>
       <CATEGORY id="960">Kompletní nabídka her &gt; Hry podle vydavatele &gt; Asmodee</CATEGORY>
+      <CATEGORY id="1389">Kompletní nabídka her &gt; Hry podle věku &gt; Pro děti od 12 let</CATEGORY>
+      <CATEGORY id="816">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro dva hráče</CATEGORY>
+      <CATEGORY id="819">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro tři hráče</CATEGORY>
       <DEFAULT_CATEGORY id="975">Kompletní nabídka her</DEFAULT_CATEGORY>
       </CATEGORIES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Rok vydání (v češtině):</NAME>
         <VALUE>2027</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Minimální počet hráčů</NAME>
+        <VALUE>2</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální počet hráčů</NAME>
+        <VALUE>3</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Doporučený věk</NAME>
+        <VALUE>12+</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Herní doba</NAME>
+        <VALUE>30 minut.</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Jazyk pravidel</NAME>
+        <VALUE>Čeština</VALUE>
         </INFORMATION_PARAMETER>
       </INFORMATION_PARAMETERS>
     <VISIBILITY>hidden</VISIBILITY>
@@ -99391,6 +99444,14 @@
     <PURCHASE_PRICE>874.25</PURCHASE_PRICE>
     <PRICE>928.93</PRICE>
     <NAME>Formaggio</NAME>
+    <DESCRIPTION>&lt;p&gt;Jste italskými výrobci sýrů ze sluncem zalitých kopců venkovské Itálie, kteří vyrábějí, nechávají zrát a prodávají své řemeslné sýry. Vaše řemeslo je prací z lásky – spojujete tradici s inovací, abyste vytvořili ty nejvybranější sýry. Vaším cílem je vybudovat proslulou sýrárnu, jejíž výrobky, od jemně krémové mozzarelly až po chuťově výrazné pecorino, se stanou pýchou Itálie i závistí celého světa.&lt;/p&gt;
+&lt;p&gt;Formaggio je hra s umísťováním pracovníků, ve které všichni hrajete současně. Vyrábějte sýr a získávejte suroviny v kvadrantu herního plánu otočeném k vám. Jakmile všichni dokončíte své akce, herní plán se otočí – váš sýr zraje a před vámi se objeví nové prodejní místo. Protože všichni hrajete současně, Formaggio vám dopřává pocit plnohodnotné strategické eurohry, odehrané během pouhých 40 minut.&lt;/p&gt;
+&lt;p&gt;Formaggio je samostatně hratelné rozšíření ke hře Fromage. To znamená, že Formaggio můžete hrát samostatně, nebo jej kombinovat se základní hrou Fromage.&lt;/p&gt;
+&lt;h3&gt;Obsah balení:&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;1 pětidílný herní plán&lt;/li&gt;&lt;li&gt;12 plánků&lt;/li&gt;&lt;li&gt;2 mističky na žetony&lt;/li&gt;&lt;li&gt;4 hráčské desky&lt;/li&gt;&lt;li&gt;40 karet&lt;/li&gt;&lt;li&gt;12 pracovníků&lt;/li&gt;&lt;li&gt;60 žetonů sýra&lt;/li&gt;&lt;li&gt;32 destiček budov&lt;/li&gt;&lt;li&gt;1 bodovací bloček&lt;/li&gt;&lt;li&gt;20 destiček vína&lt;/li&gt;&lt;li&gt;22 žetonů gondol&lt;/li&gt;&lt;li&gt;36 žetonů ovoce&lt;/li&gt;&lt;li&gt;36 žetonů hospodářských zvířat&lt;/li&gt;&lt;li&gt;36 žetonů staveb,&lt;/li&gt;&lt;li&gt;8 násobících žetonů surovin&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;česká pravidla&lt;/p&gt;</DESCRIPTION>
+    <SHORT_DESCRIPTION>Samostatně hratelné pokračování sýrového hitu Fromage.</SHORT_DESCRIPTION>
+    <META_DESCRIPTION>Samostatně hratelné pokračování sýrového hitu Fromage.</META_DESCRIPTION>
     <MANUFACTURER>R2i</MANUFACTURER>
     <SUPPLIER>Asmodee Czech Republic</SUPPLIER>
     <IMAGES>
@@ -99424,6 +99485,11 @@
     <CATEGORIES>
       <CATEGORY id="1692">neroztřízené</CATEGORY>
       <CATEGORY id="960">Kompletní nabídka her &gt; Hry podle vydavatele &gt; Asmodee</CATEGORY>
+      <CATEGORY id="1395">Kompletní nabídka her &gt; Hry podle věku &gt; Pro děti od 14 let</CATEGORY>
+      <CATEGORY id="813">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro jednoho hráče</CATEGORY>
+      <CATEGORY id="816">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro dva hráče</CATEGORY>
+      <CATEGORY id="819">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro tři hráče</CATEGORY>
+      <CATEGORY id="822">Kompletní nabídka her &gt; Hry podle počtu hráčů &gt; Pro čtyři hráče</CATEGORY>
       <DEFAULT_CATEGORY id="975">Kompletní nabídka her</DEFAULT_CATEGORY>
       </CATEGORIES>
     <RELATED_VIDEOS>
@@ -99436,6 +99502,22 @@
       <INFORMATION_PARAMETER>
         <NAME>Rok vydání (v češtině):</NAME>
         <VALUE>2027</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Minimální počet hráčů</NAME>
+        <VALUE>1</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální počet hráčů</NAME>
+        <VALUE>4</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Doporučený věk</NAME>
+        <VALUE>14+</VALUE>
+        </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Herní doba</NAME>
+        <VALUE>40 minut.</VALUE>
         </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Jazyk pravidel</NAME>
@@ -107214,7 +107296,7 @@
         </FLAG>
       <FLAG>
         <CODE>custom2</CODE>
-        <VALID_UNTIL>2027-01-22</VALID_UNTIL>
+        <VALID_UNTIL>2027-02-19</VALID_UNTIL>
         </FLAG>
       </FLAGS>
     <AVAILABILITY_OUT_OF_STOCK>Vyprodáno</AVAILABILITY_OUT_OF_STOCK>
