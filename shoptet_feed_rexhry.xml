@@ -28884,9 +28884,9 @@
     <IMAGES>
       <IMAGE>https://admin.planetaher.cz/upload/product-images/1000x1000/tantrix-propojte-se-8.jpg?_gl=1*1g9ysdb*_gcl_aw*R0NMLjE3NjQ1MTQyMjAuQ2p3S0NBaUE4Nl9KQmhBSUVpd0E0aTlKdTktdUhCQm9VUFdnQmhTREdkR1dGYVB0TUo5VGZBTW04V1NEU3Y2bzE2RW1NQ0t6M2VnSk5Sb0NTeXdRQXZEX0J3RQ..*_gcl_au*MTIzNjMyNjk1NS4xNzYyNzY0NjMw*_ga*NTc3NT</IMAGE>
       </IMAGES>
-    <AVAILABILITY_OUT_OF_STOCK>Skladem u dodavatele</AVAILABILITY_OUT_OF_STOCK>
+    <AVAILABILITY_OUT_OF_STOCK>Vyprodáno</AVAILABILITY_OUT_OF_STOCK>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <CATEGORIES>
       <CATEGORY id="945">Kompletní nabídka her &gt; Hry podle vydavatele &gt; Rexhry</CATEGORY>
       <DEFAULT_CATEGORY id="975">Kompletní nabídka her</DEFAULT_CATEGORY>
@@ -32679,9 +32679,9 @@
     <IMAGES>
       <IMAGE>https://www.rexhry.cz/storage/media/cbe334f6-8ae8-4da4-a4f5-375adc4ba075.jpg</IMAGE>
       </IMAGES>
-    <AVAILABILITY_OUT_OF_STOCK>Skladem u dodavatele</AVAILABILITY_OUT_OF_STOCK>
+    <AVAILABILITY_OUT_OF_STOCK>Vyprodáno</AVAILABILITY_OUT_OF_STOCK>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <CATEGORIES>
       <CATEGORY id="945">Kompletní nabídka her &gt; Hry podle vydavatele &gt; Rexhry</CATEGORY>
       <DEFAULT_CATEGORY id="975">Kompletní nabídka her</DEFAULT_CATEGORY>
